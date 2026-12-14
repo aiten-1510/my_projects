@@ -1,0 +1,98 @@
+body{
+    background-color: #daf1ff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.6;
+}
+.app{
+    background-color: white;
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin: 100px;
+
+}
+.app h1{
+    color:#1d4efd;
+    font-weight: bold;
+    font-size: 70px;
+    text-align: center;
+}
+.app p{
+    text-align: center;
+}
+.form{
+    background-color:  #daf1ff;
+    padding: 20px 24px;
+    margin: 100px;
+    border-radius: 12px;
+    text-align: center;
+}
+.form input{
+    padding: 10px 10px;
+    border-radius: 12px;
+    display: block;
+    margin: 20px;
+    margin-left: 230px;
+    width: 40%;
+    color: rgb(20, 20, 20);
+    background-color: white;
+}
+.form input:focus{
+    background-color: rgb(148, 217, 245);
+    outline: none;
+    border-color: blue;
+}
+.form button{
+    background-color: #1d4efd;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 14px;
+    border: hidden;
+    margin-right: 270px;
+}
+.form button:hover{
+    background-color: rgb(5, 5, 73);
+}
+.form p{
+    color: #1d4efd;
+    font-weight: bold;
+    margin-right:200px ;
+    margin-left: 10px;
+}
+.list{
+    background-color: #daf1ff;
+    border-radius: 12px;
+    padding-bottom: 10px;
+}
+.list h2{
+    color: #1d4efd;
+    font-weight: bold;
+    font-size: 50px;
+    text-align: center;
+}
+.product-card{
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px 10px;
+    margin-left: 300px;
+    margin-right: 300px;
+    margin-bottom: 50px;
+}
+.product-card h3{
+    color: #1d4efd;
+    font-weight: bold;
+}
+.product-card p{
+    display: block;
+    margin-top: 10px;
+    text-align: left;
+}
+.product-card button{
+    background-color: #1d4efd;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 14px;
+    border: hidden;
+}
+.product-card button:hover{
+    background-color: rgb(5, 5, 73);
+}
