@@ -1,0 +1,76 @@
+body {
+    background-color:aliceblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.app {
+    background-color:white;
+    padding: 20px 24px;
+    margin: 40px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 70px;
+    font-weight: bold;
+    color: #1d4ed8;;
+}
+
+#taskInput {
+    border-radius: 12px;
+    padding: 10px 14px;
+    width: 80%;
+    display:block;
+    color: rgb(39, 38, 38);
+    margin-bottom: 30px;
+}
+
+input:focus {
+    background-color: rgb(143, 197, 243);
+    border-color: #1d4ed8;
+    outline: none;
+}
+
+button {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #071c53;
+}
+
+#message {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+li {
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 8px;
+    background-color: #f5f7fb;
+}
+
+li span {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+li input {
+    margin-top: 10px;
+    display: block;
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+li button {
+    margin-top: 6px;
+}
