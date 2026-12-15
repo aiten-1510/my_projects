@@ -5,18 +5,18 @@ This repository showcases my practice projects in web development and programmin
 ## Web Development Projects
 
 ### 1. Website Project 1
-- **Folder:** `website-1/`
-- **Live Demo:** https://aiten-1510.github.io/my_projects/website-1/
+- **Folder:** `website_1/`
+- **Live Demo:** https://aiten-1510.github.io/my_projects/website_1/
 - **Overview:** An interactive web project focusing on front-end structure, styling, and user interaction.
 
 ### 2. Website Project 2
-- **Folder:** `website-2/`
-- **Live Demo:** https://aiten-1510.github.io/my_projects/website-2/
+- **Folder:** `website_2/`
+- **Live Demo:** https://aiten-1510.github.io/my_projects/website_2/
 - **Overview:** A web page built with HTML, CSS, and JavaScript to practice responsive layout and page design.
 
 ### 3. Website Project 3
-- **Folder:** `website-3/`
-- **Live Demo:**  https://aiten-1510.github.io/my_projects/website-3/
+- **Folder:** `website_3/`
+- **Live Demo:**  https://aiten-1510.github.io/my_projects/website_3/
 - **Overview:** A front-end web project demonstrating interactive elements and clean styling.
 
 ---
