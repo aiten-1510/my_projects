@@ -1,7 +1,5 @@
 # my_projects
 
-# Programming & Web Development Projects
-
 This repository showcases my practice projects in web development and programming logic.
 
 ## Web Development Projects
